@@ -1,0 +1,11 @@
+# === IntelliJ / Java ===
+.idea/
+out/
+*.iml
+*.class
+.DS_Store
+
+# === Opcional ===
+# Ignorar compilados y archivos del sistema
+target/
+bin/
